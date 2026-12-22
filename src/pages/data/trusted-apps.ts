@@ -9,13 +9,13 @@ import type { Resource } from '../../utils/ldp';
 export const prerender = false;
 
 const trustedAppsUris = [
-  'https://welcometomyplace.org/api/app',
-  'https://mutual-aid.app/api/app',
-  'https://mastopod.com/api/app',
-  'https://bienvenuechezmoi.org/api/app',
-  'https://lentraide.app/api/app',
-  'https://portejunes.com/api/app',
-  'https://la-carte-des-savoirs.com/api/app'
+  'https://welcometomyplace.org/app.json',
+  'https://mutual-aid.app/app.json',
+  'https://mastopod.com/app.json',
+  'https://bienvenuechezmoi.org/app.json',
+  'https://lentraide.app/app.json',
+  'https://portejunes.com/app.json',
+  'https://la-carte-des-savoirs.com/app.json'
 ];
 
 export const GET: APIRoute = async ({ request }) => {
